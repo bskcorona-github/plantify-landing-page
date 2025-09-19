@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantify - Plant Shop Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <!-- Logo -->
+            <div class="logo">
+                <img src="images/logo.png" alt="Plantify Logo">
+            </div>
+            
+            <!-- Navigation -->
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link">Shop</a></li>
+                    <li>
+                        <a href="#" class="nav-link products-link">
+                            Products
+                            <svg width="8" height="4" viewBox="0 0 8 4" fill="currentColor">
+                                <path d="M1 1L4 3L7 1" stroke="currentColor" stroke-width="1.2"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li><a href="#" class="nav-link">Fertilizer</a></li>
+                    <li><a href="#" class="nav-link">Guide</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Header Actions -->
+            <div class="header-actions">
+                <div class="search-icon">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <circle cx="9" cy="9" r="8" stroke="currentColor" stroke-width="2"/>
+                        <path d="m21 21-4.35-4.35" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </div>
+                <div class="header-icons">
+                    <div class="user-icon">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="cart-icon">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M5 7h14l-1 8H6L5 7z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M5 7L3 1H1" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="6" cy="20" r="1" fill="currentColor"/>
+                            <circle cx="17" cy="20" r="1" fill="currentColor"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-pattern"></div>
+        <div class="hero-content">
+            <!-- Hero Text -->
+            <div class="hero-text">
+                <h1 class="hero-title">Happiness blooms from within</h1>
+                <p class="hero-subtitle">Our environment, the world in which we live and work, is a mirror of our attitudes and expectations.</p>
+            </div>
+            
+            <!-- Hero Actions -->
+            <div class="hero-actions">
+                <button class="shop-now-btn">Shop now</button>
+                <a href="#" class="explore-link">
+                    Explore plants
+                    <svg width="16" height="1" viewBox="0 0 16 1">
+                        <line x1="0" y1="0.5" x2="16" y2="0.5" stroke="currentColor" stroke-width="1.2"/>
+                    </svg>
+                </a>
+            </div>
+            
+            <!-- Hero Tags -->
+            <div class="hero-tags">
+                <div class="tag new" style="position: absolute; left: 708px; top: 211px;">New</div>
+                <div class="tag popular" style="position: absolute; left: 708px; top: 476px;">Popular</div>
+                <div class="tag featured" style="position: absolute; left: 938px; top: 211px;">Featured</div>
+            </div>
+            
+            <!-- Hero Images - Group 13 -->
+            <div class="hero-images">
+                <!-- Group 11 - Main Anthurium with overlay -->
+                <div class="hero-main-plant">
+                    <img src="images/anthurium-main.png" alt="Anthurium Flower" class="hero-main-img">
+                    <div class="hero-plant-overlay">
+                        <h3 class="hero-plant-title">Anthurium Flower</h3>
+                        <p class="hero-plant-description">The flower of human being. It has meaningful of fact that the plant always grow whatever season and weather...</p>
+                        <button class="hero-read-more-btn">READ MORE</button>
+                    </div>
+                </div>
+                
+                <!-- Side Plants -->
+                <div class="hero-side-plants">
+                    <img src="images/plant-2.png" alt="Plant 2" class="hero-side-plant">
+                    <img src="images/plant-3.png" alt="Plant 3" class="hero-side-plant">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spacer Section -->
+    <section class="spacer-section"></section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="search-container">
+            <button class="filter-btn">
+                <svg width="30" height="28" viewBox="0 0 30 28">
+                    <line x1="0" y1="7" x2="30" y2="7" stroke="currentColor" stroke-width="1"/>
+                    <line x1="0" y1="18" x2="30" y2="18" stroke="currentColor" stroke-width="1"/>
+                    <line x1="0" y1="29" x2="30" y2="29" stroke="currentColor" stroke-width="1"/>
+                    <circle cx="24" cy="7" r="3" fill="currentColor"/>
+                    <circle cx="6" cy="18" r="3" fill="currentColor"/>
+                    <circle cx="6" cy="29" r="3" fill="currentColor"/>
+                </svg>
+            </button>
+            <input type="text" class="search-input" placeholder="Search flowers...">
+            <button class="search-btn">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                    <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/>
+                    <path d="m21 21-4.35-4.35" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <div class="featured-content">
+            <div class="section-header">
+                <h2 class="section-title">Featured</h2>
+                <a href="#" class="view-all">view all</a>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="images/featured-1.png" alt="Peperomia Ginny">
+                    <div class="product-info">
+                        <h3>Peperomia Ginny</h3>
+                        <div class="product-price">$25</div>
+                        <div class="product-options">
+                            <span>Pot color</span>
+                            <div class="color-options">
+                                <span class="color" style="background: #39362E;"></span>
+                                <span class="color" style="background: #F3A195;"></span>
+                                <span class="color" style="background: #EFEAE6;"></span>
+                                <span class="color" style="background: #C38364;"></span>
+                            </div>
+                            <button class="buy-btn">Buy</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/featured-5.png" alt="Bird's Nest Fern">
+                    <div class="product-info">
+                        <h3>Bird's Nest Fern</h3>
+                        <div class="product-price">$45</div>
+                        <div class="product-options">
+                            <span>Pot color</span>
+                            <div class="color-options">
+                                <span class="color" style="background: #39362E;"></span>
+                                <span class="color" style="background: #F3A195;"></span>
+                                <span class="color" style="background: #EFEAE6;"></span>
+                                <span class="color" style="background: #C38364;"></span>
+                            </div>
+                            <button class="buy-btn outline">Buy</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/featured-2.png" alt="Large Majesty Palm">
+                    <div class="product-info">
+                        <h3>Large Majesty Palm</h3>
+                        <div class="product-price">$52</div>
+                        <div class="product-options">
+                            <span>Pot color</span>
+                            <div class="color-options">
+                                <span class="color" style="background: #39362E;"></span>
+                                <span class="color" style="background: #FFD2B7;"></span>
+                                <span class="color" style="background: #EDE5DA;"></span>
+                                <span class="color" style="background: #C38364;"></span>
+                            </div>
+                            <button class="buy-btn outline">Buy</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/featured-3.png" alt="Pet Friendly Plant">
+                    <div class="product-info">
+                        <h3>Pet Friendly Plant</h3>
+                        <div class="product-price">$30</div>
+                        <div class="product-options">
+                            <span>Pot color</span>
+                            <div class="color-options">
+                                <span class="color" style="background: #39362E;"></span>
+                                <span class="color" style="background: #F3A195;"></span>
+                                <span class="color" style="background: #EFEAE6;"></span>
+                                <span class="color" style="background: #C38364;"></span>
+                            </div>
+                            <button class="buy-btn outline">Buy</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/featured-4.png" alt="Duo Friendly Plant">
+                    <div class="product-info">
+                        <h3>Duo Friendly Plant</h3>
+                        <div class="product-price">$52</div>
+                        <div class="product-options">
+                            <span>Pot color</span>
+                            <div class="color-options">
+                                <span class="color" style="background: #39362E;"></span>
+                                <span class="color" style="background: #F3A195;"></span>
+                                <span class="color" style="background: #EFEAE6;"></span>
+                                <span class="color" style="background: #C38364;"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Navigation Arrow -->
+            <div class="nav-arrow" style="position: absolute; right: 140px; top: 276px;">
+                <div style="width: 56px; height: 56px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 75px rgba(0, 79, 68, 0.3);">
+                    <svg width="32" height="32" viewBox="0 0 32 32" transform="rotate(90)">
+                        <path d="M8 12L16 20L24 12" stroke="#004F44" stroke-width="2" fill="none"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section class="new-arrivals">
+        <div class="new-arrivals-content">
+            <div class="new-arrivals-header">
+                <h2 class="section-title">Colorful New Arrivals</h2>
+                <a href="#" class="view-all">view all</a>
+            </div>
+            
+            <div class="new-arrivals-grid">
+                <div class="arrival-item">
+                    <img src="images/new-arrival-1.png" alt="Blue Lily">
+                    <div class="featured-overlay">
+                        <h3>Blue Lily</h3>
+                        <a href="#">
+                            more information
+                            <svg width="20" height="1" viewBox="0 0 20 1">
+                                <line x1="0" y1="0.5" x2="20" y2="0.5" stroke="currentColor" stroke-width="1"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="arrival-item">
+                    <img src="images/new-arrival-2.png" alt="New Arrival 2">
+                </div>
+                <div class="arrival-item">
+                    <img src="images/new-arrival-3.png" alt="New Arrival 3">
+                </div>
+                <div class="arrival-item">
+                    <img src="images/new-arrival-4.png" alt="New Arrival 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plant Stands Section -->
+    <section class="plant-stands">
+        <div class="plant-stands-content">
+            <h2 class="plant-stands-title">Plant stands</h2>
+            <div class="plant-stands-images">
+                <img src="images/plant-stand-1.png" alt="Plant Stand 1">
+                <img src="images/plant-stand-2.png" alt="Plant Stand 2">
+                <img src="images/plant-stand-3.png" alt="Plant Stand 3">
+            </div>
+        </div>
+    </section>
+
+    <!-- Large Hero Image with Overlay -->
+    <section class="hero-large-image">
+        <img src="images/hero-plant.png" alt="Large Plant Display">
+        
+        <!-- Free Shipping Overlay -->
+        <div class="shipping-overlay">
+            <div class="shipping-content">
+                <h3 class="shipping-title">Free Shipping Services</h3>
+                <p class="shipping-subtitle">*only for the same region</p>
+                
+                <div class="contact-overlay-info">
+                    <div class="contact-overlay-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                        <span>+62 1189-2719-00</span>
+                    </div>
+                    <div class="contact-overlay-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.5"/>
+                            <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                        <span>order@platify.co</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 右側の花の画像エリア -->
+            <div class="shipping-flowers">
+                <!-- SVG flowers or decorative elements would go here -->
+                <div class="flower-vases">
+                    <div class="vase vase-1"></div>
+                    <div class="vase vase-2"></div>
+                    <div class="vase vase-3"></div>
+                    <div class="vase vase-4"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit Us Section -->
+    <section class="visit-us">
+        <div class="visit-content">
+            <div class="map-container">
+                <img src="images/map-background.png" alt="Map" class="map-bg">
+                <div class="map-overlay"></div>
+                
+                <div class="visit-card">
+                    <h3 class="visit-title">Visit us</h3>
+                    <address class="visit-address">
+                        Gekikara Street 16, Atalanta<br>
+                        1327 Block M<br>
+                        Mardial, Sigure<br>
+                        T2G 0T2
+                    </address>
+                    <p class="visit-hours">Open day : 11am–5:30pm everyday</p>
+                </div>
+                
+                <button class="directions-btn">
+                    <svg width="17" height="17" viewBox="0 0 17 17">
+                        <path d="M8.5 1L15.5 8.5L8.5 16L1.5 8.5Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    GET DIRECTIONS
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-note">© 2024 Plantify. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
